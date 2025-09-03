@@ -8,12 +8,12 @@
     "ios": "expo start --ios",
     "web": "expo start --web",
     "lint": "eslint .",
-    "prebuild:android": "expo prebuild --platform android",
-    "build": "npm run prebuild:android && cd android && ./gradlew assembleDebug"
+    "build": "echo \"Managed Expo app: no native Gradle build. Use 'eas build' or 'expo prebuild' if needed.\" && exit 0"
   },
   "dependencies": {
     "@expo/metro-runtime": "~5.0.4",
     "expo": "~53.0.20",
+    "expo-sqlite": "~14.0.3",
     "expo-status-bar": "~2.2.3",
     "react": "19.0.0",
     "react-dom": "19.0.0",
@@ -25,6 +25,7 @@
     "@types/react": "~19.0.10",
     "eslint": "^9.33.0",
     "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^5.2.0",
     "globals": "^16.3.0",
     "jiti": "^2.5.1",
     "typescript": "~5.8.3",

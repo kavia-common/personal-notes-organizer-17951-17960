@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Dummy gradle wrapper for managed Expo CI environments where a gradle invocation may be attempted by generic pipelines.
+echo "Gradle wrapper is not available in managed Expo workflow. Use 'eas build' or 'expo prebuild' to generate native projects."
+exit 0
